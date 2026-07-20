@@ -1,5 +1,6 @@
 "use client"
 import Header from "./header";
+import WelcomeBanner from "./Welcome_Banner";
 
 
 export default function Dashboard_content(){
@@ -13,7 +14,8 @@ export default function Dashboard_content(){
     return(
         <>
         <Header onOpenTransaction={handleOpenTransaction}/>
-        <main className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans ">
+        <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 ">
+            <WelcomeBanner/>
             
 
         </main>
